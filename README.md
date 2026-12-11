@@ -1,14 +1,11 @@
-<h1 align="left" id="ralph-title">👋 Hello there! I'm Ralph Gonzaga</h1>
+<h1 align="left" id="ralph-title">👋 Hello there! I'm <picture><source media="(prefers-color-scheme: dark)" srcset="./img/name-dark.svg" /><img src="./img/name-light.svg" height="32" alt="Ralph Gonzaga" /></picture></h1>
 <h3 align="left">I build and automate things in the Cloud ☁️</h3>
 
+<h3 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/heading-connect-dark.svg" /><img src="./img/heading-connect-light.svg" height="22" alt="Connect with me" /></picture></h3>
 
+<p align="left"><a href="https://ralphgonzaga.vercel.app"><img alt="Portfolio" src="https://img.shields.io/website?url=https%3A%2F%2Fralphgonzaga.vercel.app&label=PORTFOLIO&up_message=VISIT%20ME" /></a> <a href="https://www.linkedin.com/in/ralph-dainiell"><img src="./img/badge-linkedin.svg" alt="LinkedIn" /></a> <a href="mailto:gonzagaralphD@gmail.com"><img src="./img/badge-email.svg" alt="Email me" /></a></p>
 
-<h3 align="left">Connect with me</h3>
-<p align="left"><a href="https://ralphgonzaga.vercel.app"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fralphgonzaga.vercel.app&label=PORTFOLIO&up_message=VISIT%20ME" /></a></p>
-<p align="left"><a href="mailto:gonzagaralphD@gmail.com"><img src="./img/connect-gmail.svg" width="100" height="120" alt="Email me" title="Email me" /></a><a href="https://www.linkedin.com/in/ralph-dainiell"><img src="./img/connect-linkedin.svg" width="100" height="120" alt="LinkedIn" title="LinkedIn" /></a></p>
-
-
-<h2 align="left" id="ralph-tech">Favorite Tech</h2>
+<h2 align="left" id="ralph-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/heading-favorite-tech-dark.svg" /><img src="./img/heading-favorite-tech-light.svg" height="26" alt="Favorite Tech" /></picture></h2>
 
 > Tools, platforms, and languages I like to work with.
 
@@ -30,3 +27,5 @@
     <td align="center" width="96"><a href="#ralph-tech"><img src="./img/azure.svg" width="48" height="48" alt="Azure" /></a><br>Azure</td>
   </tr>
 </table>
+
+
