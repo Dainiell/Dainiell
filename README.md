@@ -29,6 +29,3 @@
     <td align="center" width="96"><a href="#ralph-tech"><img src="./img/azure.svg" width="48" height="48" alt="Azure" /></a><br>Azure</td>
   </tr>
 </table>
-
-<br>
-
