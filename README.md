@@ -4,12 +4,9 @@
 
 
 <h3 align="left">Connect with me</h3>
-
+<p align="left"><a href="https://ralphgonzaga.vercel.app"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fralphgonzaga.vercel.app&label=PORTFOLIO&up_message=VISIT%20ME" /></a></p>
 <p align="left"><a href="mailto:gonzagaralphD@gmail.com"><img src="./img/connect-gmail.svg" width="100" height="120" alt="Email me" title="Email me" /></a><a href="https://www.linkedin.com/in/ralph-dainiell"><img src="./img/connect-linkedin.svg" width="100" height="120" alt="LinkedIn" title="LinkedIn" /></a></p>
 
-
-
-<br>
 
 <h2 align="left" id="ralph-tech">Favorite Tech</h2>
 
