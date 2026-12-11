@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="20" role="img" aria-label="EMAIL">
+<linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+<clipPath id="r"><rect width="69" height="20" rx="3" fill="#fff"/></clipPath>
+<g clip-path="url(#r)"><rect width="45" height="20" fill="#555"/><rect x="45" width="6" height="20" fill="#C9CF2A" transform="translate(0 0)"/><rect x="45" width="6" height="20" fill="#CE2A2D" transform="translate(6 0)"/><rect x="45" width="6" height="20" fill="#0B66C2" transform="translate(12 0)"/><rect x="45" width="6" height="20" fill="#22AA55" transform="translate(18 0)"/><rect width="69" height="20" fill="url(#s)"/></g>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+<text x="22.5" y="15" fill="#010101" fill-opacity=".3">EMAIL</text><text x="22.5" y="14">EMAIL</text></g>
+</svg>
