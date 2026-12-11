@@ -1,9 +1,11 @@
-<h1 align="left" id="ralph-title">👋 Hello there! I'm <picture><source media="(prefers-color-scheme: dark)" srcset="./img/name-dark.svg" /><img src="./img/name-light.svg" height="32" alt="Ralph Gonzaga" /></picture></h1>
-<h3 align="left">I build and automate things in the Cloud ☁️</h3>
+<h1 align="left" id="ralph-title">👋 <picture><source media="(prefers-color-scheme: dark)" srcset="./img/title-dark.svg" /><img src="./img/title-light.svg" width="614" alt="Hello there! I'm Ralph Gonzaga" /></picture></h1>
+<h3 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/subtitle-dark.svg" /><img src="./img/subtitle-light.svg" width="373" alt="I build and automate things in the Cloud" /></picture> ☁️</h3>
 
 <h3 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/heading-connect-dark.svg" /><img src="./img/heading-connect-light.svg" height="22" alt="Connect with me" /></picture></h3>
 
-<p align="left"><a href="https://ralphgonzaga.vercel.app"><img alt="Portfolio" src="https://img.shields.io/website?url=https%3A%2F%2Fralphgonzaga.vercel.app&label=PORTFOLIO&up_message=VISIT%20ME" /></a> <a href="https://www.linkedin.com/in/ralph-dainiell"><img src="./img/badge-linkedin.svg" alt="LinkedIn" /></a> <a href="mailto:gonzagaralphD@gmail.com"><img src="./img/badge-email.svg" alt="Email me" /></a></p>
+<p align="left"><a href="https://ralphgonzaga.vercel.app"><img alt="Portfolio" src="https://img.shields.io/website?url=https%3A%2F%2Fralphgonzaga.vercel.app&label=PORTFOLIO&up_message=VISIT%20ME" /></a></p>
+
+<p align="left"><a href="https://www.linkedin.com/in/ralph-dainiell"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" /></a> <a href="mailto:gonzagaralphD@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" /></a></p>
 
 <h2 align="left" id="ralph-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/heading-favorite-tech-dark.svg" /><img src="./img/heading-favorite-tech-light.svg" height="26" alt="Favorite Tech" /></picture></h2>
 
@@ -28,4 +30,5 @@
   </tr>
 </table>
 
+<br>
 
