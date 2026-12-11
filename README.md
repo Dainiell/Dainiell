@@ -2,7 +2,7 @@
 
 <p align="left"><a href="https://ralphgonzaga.vercel.app"><img alt="Portfolio" src="https://img.shields.io/website?url=https%3A%2F%2Fralphgonzaga.vercel.app&label=PORTFOLIO&up_message=VISIT%20ME" /></a></p>
 
-<h2 align="left" id="ralph-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/heading-favorite-tech-dark.svg" /><img src="./img/heading-favorite-tech-light.svg" height="26" alt="Favorite Tech" /></picture></h2>
+<h2 align="left" id="ralph-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/heading-favorite-tech-dark.svg?v=2" /><img src="./img/heading-favorite-tech-light.svg?v=2" height="26" alt="Favorite Tech" /></picture></h2>
 
 > Tools, platforms, and languages I like to work with.
 
